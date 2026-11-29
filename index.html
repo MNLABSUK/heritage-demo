@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sample story-journey page by MN Labs Ltd for the Newbridge Memo tender (NOV680916). All content is fictional.">
+  <title>Saturday night at the Institute — sample story journey (MN Labs)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <div class="sample-banner" role="note">
+    <strong data-i18n="sampleStrong">Sample / demo content</strong>
+    <span data-i18n="sampleBody">This page was made by MN Labs Ltd for the Newbridge Memo tender (Sell2Wales NOV680916). It shows how a story journey could work. Every name, place, quotation and object on this page is fictional. It is not a real oral history and should not be treated as historical evidence.</span>
+  </div>
+
+  <header class="site">
+    <div class="header-inner">
+      <a class="brand" href="#main">
+        <span class="brand-kicker" data-i18n="brandKicker">Digital museum  ·  sample collection</span>
+        <span class="brand-title" data-i18n="brandTitle">Cwm Branwen Miners' Institute</span>
+      </a>
+      <div class="header-actions">
+        <a class="research-link" href="#researcher" data-i18n="researchLink">Are you a researcher? Click here.</a>
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langGroup">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="cy" aria-pressed="false">CY</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="breadcrumb">
+      <span data-i18n="crumbCollection">Sample collection</span>
+      <span aria-hidden="true"> / </span>
+      <a href="#stops" data-i18n="crumbJourneys">Story journeys</a>
+      <span aria-hidden="true"> / </span>
+      <span data-i18n="pageTitle">Saturday night at the Institute</span>
+    </p>
+
+    <header class="hero">
+      <div>
+        <p class="stop-kicker" data-i18n="crumbJourneys">Story journeys</p>
+        <h1 data-i18n="pageTitle">Saturday night at the Institute</h1>
+        <div data-para="lede">
+          <span class="pending" hidden></span>
+          <p class="lede copy">A sample journey through a Saturday dance at a fictional Welsh miners' institute: the queue at the door, a remembered evening, and the objects that still hold the story.</p>
+        </div>
+        <p class="meta-line" data-i18n="metaLine">Story journey  ·  Fictional sample  ·  About 8 minutes to explore</p>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/institute.svg" width="640" height="400" alt="Illustration of a stone miners' institute with a pediment, tall windows and a banner over the door, set against a valley hillside. Sample artwork of a fictional building.">
+        <figcaption data-i18n="heroCaption">Illustration: the fictional Cwm Branwen Miners' Institute and Memorial Hall. Sample artwork, not a real building.</figcaption>
+      </figure>
+    </header>
+
+    <nav class="stops-nav" id="stops" aria-labelledby="stops-title">
+      <h2 id="stops-title" data-i18n="stopsTitle">Stops on this journey</h2>
+      <ol>
+        <li><a href="#stop-1" data-i18n="stop1link">The doors open</a></li>
+        <li><a href="#stop-2" data-i18n="stop2link">A remembered Saturday</a></li>
+        <li><a href="#stop-3" data-i18n="stop3link">Objects that hold the evening</a></li>
+        <li><a href="#stop-4" data-i18n="stop4link">The walk home</a></li>
+      </ol>
+    </nav>
+
+    <article class="stop" id="stop-1">
+      <p class="stop-kicker" data-i18n="kicker1">Stop 1</p>
+      <h2 data-i18n="hStop1">The doors open</h2>
+      <div data-para="p1a">
+        <span class="pending" hidden></span>
+        <p class="copy">On a Saturday the High Street filled early. People came down from the terraces in their best coats, tickets ready, and waited under the Institute lamps until the doors were opened from inside.</p>
+      </div>
+      <div data-para="p1b">
+        <span class="pending" hidden></span>
+        <p class="copy">The cloakroom took the coats. The committee took the tickets. From the stairs you could already hear the band tuning in the ballroom — a sound that, in this invented account, meant the week was over and the night had started.</p>
+      </div>
+    </article>
+
+    <article class="stop" id="stop-2">
+      <p class="stop-kicker" data-i18n="kicker2">Stop 2  ·  Oral history</p>
+      <h2 data-i18n="hStop2">A remembered Saturday</h2>
+      <div data-para="p2a">
+        <span class="pending" hidden></span>
+        <p class="copy">The recording below is a fictional oral history, written for this demonstration. It is not a real person's testimony. In the finished platform, a visitor would hear the speaker and read the transcript at the same time. Clicking a line of the transcript would jump to that moment in the recording.</p>
+      </div>
+
+      <div class="oh-layout">
+        <section class="player" aria-labelledby="player-title">
+          <h3 id="player-title" data-i18n="playerTitle">Oral history player</h3>
+          <p class="player-note" data-i18n="playerNote">Audio is not included in this sample. The player is a placeholder. Use “Preview the synchronised transcript” to see how a line would highlight as the recording played.</p>
+          <div class="player-face">
+            <button type="button" class="play-btn" id="play-btn" aria-label="Play is not available in this sample" title="Audio is not included in this sample">&#9654;</button>
+            <div style="flex:1">
+              <div class="timeline" aria-hidden="true"><span class="timeline-fill"></span></div>
+              <div class="times"><span id="time-now">00:00</span><span>01:15</span></div>
+            </div>
+          </div>
+          <button type="button" class="simulate" id="simulate" aria-pressed="false" data-i18n="simulate">Preview the synchronised transcript</button>
+          <p class="vh" id="player-live" aria-live="polite"></p>
+        </section>
+
+        <section class="transcript" id="transcript" aria-labelledby="trans-title">
+          <h3 id="trans-title" data-i18n="transTitle">Transcript</h3>
+          <ol>
+            <li>
+              <time datetime="00:00">00:00</time>
+              <button type="button" class="line"><span class="pending" hidden></span><span class="copy">You'd hear the band tuning up before you even got through the door.</span></button>
+            </li>
+            <li>
+              <time datetime="00:11">00:11</time>
+              <button type="button" class="line"><span class="pending" hidden></span><span class="copy">The stairs were always packed on a Saturday. People coming down, people going up, coats over their arms.</span></button>
+            </li>
+            <li>
+              <time datetime="00:24">00:24</time>
+              <button type="button" class="line"><span class="pending" hidden></span><span class="copy">If you were late you stood at the back of the ballroom, by the banners, and you still felt part of it.</span></button>
+            </li>
+            <li>
+              <time datetime="00:36">00:36</time>
+              <button type="button" class="line"><span class="pending" hidden></span><span class="copy">The committee ran a tight ship. Tickets at the door, a break for tea, and the last dance just before eleven.</span></button>
+            </li>
+            <li>
+              <time datetime="00:49">00:49</time>
+              <button type="button" class="line"><span class="pending" hidden></span><span class="copy">Somebody would always end up at the piano after the band had packed away. Nothing formal. Just a few more songs.</span></button>
+            </li>
+            <li>
+              <time datetime="01:02">01:02</time>
+              <button type="button" class="line"><span class="pending" hidden></span><span class="copy">I still remember the walk home up the High Street. You could hear other people's footsteps, and somebody laughing, long after the lights had gone out.</span></button>
+            </li>
+          </ol>
+        </section>
+      </div>
+    </article>
+
+    <article class="stop" id="stop-3">
+      <p class="stop-kicker" data-i18n="kicker3">Stop 3</p>
+      <h2 id="related-title" data-i18n="hStop3">Objects that hold the evening</h2>
+      <p data-i18n="relatedTitle">People, places and objects linked to this journey</p>
+      <div class="cards">
+        <a class="card" href="#record-speaker">
+          <div class="body">
+            <p class="kind" data-i18n="kindPerson">Person</p>
+            <h3 data-i18n="cardSpeaker">A former concert-goer</h3>
+            <p data-i18n="cardSpeakerEx">Fictional speaker, name withheld in this sample.</p>
+          </div>
+        </a>
+        <a class="card" href="#record-committee">
+          <div class="body">
+            <p class="kind" data-i18n="kindPeople">People</p>
+            <h3 data-i18n="cardCommittee">The Institute committee</h3>
+            <p data-i18n="cardCommitteeEx">Fictional volunteers who ran the Saturday dances.</p>
+          </div>
+        </a>
+        <a class="card" href="#record-ballroom">
+          <div class="thumb"><img src="assets/ballroom.svg" width="400" height="280" alt="Illustration of a high hall with a stage, chairs along the walls and warm lamps. Sample artwork of a fictional ballroom."></div>
+          <div class="body">
+            <p class="kind" data-i18n="kindPlace">Place</p>
+            <h3 data-i18n="cardBallroom">The ballroom</h3>
+            <p data-i18n="cardBallroomEx">The main hall of the fictional Institute.</p>
+          </div>
+        </a>
+        <a class="card" href="#record-street">
+          <div class="thumb"><img src="assets/street.svg" width="400" height="280" alt="Illustration of a valley street of terraced houses with a hillside behind and a lit lamp. Sample artwork of a fictional place."></div>
+          <div class="body">
+            <p class="kind" data-i18n="kindPlace">Place</p>
+            <h3 data-i18n="cardStreet">High Street, Cwm Branwen</h3>
+            <p data-i18n="cardStreetEx">A fictional valley street leading to the hall.</p>
+          </div>
+        </a>
+        <a class="card" href="#record-banner">
+          <div class="thumb"><img src="assets/banner.svg" width="400" height="280" alt="Illustration of a red and gold ceremonial banner hanging from a pole, labelled Cwm Branwen. Sample artwork of a fictional object."></div>
+          <div class="body">
+            <p class="kind" data-i18n="kindObject">Object</p>
+            <h3 data-i18n="cardBanner">Institute banner</h3>
+            <p data-i18n="cardBannerEx">A fictional embroidered banner used on procession days.</p>
+          </div>
+        </a>
+        <a class="card" href="#record-piano">
+          <div class="thumb"><img src="assets/piano.svg" width="400" height="280" alt="Illustration of a dark upright piano against a warm interior wall. Sample artwork of a fictional object."></div>
+          <div class="body">
+            <p class="kind" data-i18n="kindObject">Object</p>
+            <h3 data-i18n="cardPiano">Upright piano</h3>
+            <p data-i18n="cardPianoEx">A fictional instrument kept at the side of the stage.</p>
+          </div>
+        </a>
+        <a class="card" href="#record-programme">
+          <div class="thumb"><img src="assets/programme.svg" width="400" height="280" alt="Illustration of a cream printed dance programme dated 1964, marked sample only. Sample artwork of a fictional document."></div>
+          <div class="body">
+            <p class="kind" data-i18n="kindDocument">Document</p>
+            <h3 data-i18n="cardProgramme">Dance programme, 1964</h3>
+            <p data-i18n="cardProgrammeEx">A fictional printed programme for a Saturday dance.</p>
+          </div>
+        </a>
+      </div>
+    </article>
+
+    <article class="stop" id="stop-4">
+      <p class="stop-kicker" data-i18n="kicker4">Stop 4</p>
+      <h2 data-i18n="hStop4">The walk home</h2>
+      <div data-para="p4a">
+        <span class="pending" hidden></span>
+        <p class="copy">After the last dance the lights came up slowly. People found their coats and stepped back onto the High Street, still talking. In this sample, that walk home is as much a part of the Institute's story as the music was.</p>
+      </div>
+      <div data-para="p4b">
+        <span class="pending" hidden></span>
+        <p class="copy">A living heritage platform would also make room for what the building is still used for now: a concert, a school visit, a community meeting. Today's evenings would become tomorrow's heritage, added by staff and volunteers with the same care.</p>
+      </div>
+    </article>
+
+    <section class="researcher" id="researcher" aria-labelledby="research-title">
+      <h2 id="research-title" data-i18n="researchTitle">Researcher view</h2>
+      <p data-i18n="researchIntro">In the finished platform this area would sit behind “Are you a researcher? Click here.” Below is the descriptive metadata for the sample oral history, using Dublin Core field names. The same record would also appear in advanced search.</p>
+      <table class="dc">
+        <caption data-i18n="dcCaption">Dublin Core metadata for the sample oral history</caption>
+        <tbody>
+          <tr><th scope="row" data-dc-label="title">Title</th><td data-dc="title"><span class="pending" hidden></span><span class="copy">Saturday night at the Institute (sample oral history)</span></td></tr>
+          <tr><th scope="row" data-dc-label="creator">Creator</th><td data-dc="creator"><span class="pending" hidden></span><span class="copy">A former concert-goer (fictional speaker; not a real person)</span></td></tr>
+          <tr><th scope="row" data-dc-label="subject">Subject</th><td data-dc="subject"><span class="pending" hidden></span><span class="copy">Miners' institutes; Saturday dances; Community halls; South Wales Valleys (fictional place)</span></td></tr>
+          <tr><th scope="row" data-dc-label="description">Description</th><td data-dc="description"><span class="pending" hidden></span><span class="copy">A short, invented first-person memory of a Saturday dance at the fictional Cwm Branwen Miners' Institute, written only to demonstrate layout, a synchronised transcript and linked records.</span></td></tr>
+          <tr><th scope="row" data-dc-label="publisher">Publisher</th><td data-dc="publisher"><span class="pending" hidden></span><span class="copy">MN Labs Ltd (demonstration for tender NOV680916)</span></td></tr>
+          <tr><th scope="row" data-dc-label="contributor">Contributor</th><td data-dc="contributor"><span class="pending" hidden></span><span class="copy">MN Labs Ltd</span></td></tr>
+          <tr><th scope="row" data-dc-label="date">Date</th><td data-dc="date"><span class="pending" hidden></span><span class="copy">Coverage (fictional): March 1964. Recording date (fictional): 1987.</span></td></tr>
+          <tr><th scope="row" data-dc-label="type">Type</th><td data-dc="type"><span class="pending" hidden></span><span class="copy">Sound; Text; Collection (sample)</span></td></tr>
+          <tr><th scope="row" data-dc-label="format">Format</th><td data-dc="format"><span class="pending" hidden></span><span class="copy">audio/mpeg (access copy, not included in this sample); text/html; text/plain (transcript)</span></td></tr>
+          <tr><th scope="row" data-dc-label="identifier">Identifier</th><td data-dc="identifier"><span class="pending" hidden></span><span class="copy">demo:cwm-branwen:oh-0001</span></td></tr>
+          <tr><th scope="row" data-dc-label="source">Source</th><td data-dc="source"><span class="pending" hidden></span><span class="copy">Sample content created for a tender demonstration. No archival original exists.</span></td></tr>
+          <tr><th scope="row" data-dc-label="language">Language</th><td data-dc="language"><span class="pending" hidden></span><span class="copy">en (Welsh translation pending for the spoken-word text)</span></td></tr>
+          <tr><th scope="row" data-dc-label="relation">Relation</th><td data-dc="relation"><span class="pending" hidden></span><span class="copy">Is part of: Cwm Branwen Miners' Institute sample collection. References sample objects banner, piano and programme.</span></td></tr>
+          <tr><th scope="row" data-dc-label="coverage">Coverage</th><td data-dc="coverage"><span class="pending" hidden></span><span class="copy">Cwm Branwen, South Wales Valleys (fictional place); 1960s</span></td></tr>
+          <tr><th scope="row" data-dc-label="rights">Rights</th><td data-dc="rights"><span class="pending" hidden></span><span class="copy">Sample content © MN Labs Ltd, 2026. Fictional. Not for use as historical evidence.</span></td></tr>
+        </tbody>
+      </table>
+
+      <h3 data-i18n="recordsTitle">Short records for the linked items</h3>
+
+      <article class="record" id="record-speaker">
+        <p class="kind" data-i18n="kindPerson">Person</p>
+        <h3 data-i18n="cardSpeaker">A former concert-goer</h3>
+        <p data-i18n="cardSpeakerEx">Fictional speaker, name withheld in this sample.</p>
+      </article>
+      <article class="record" id="record-committee">
+        <p class="kind" data-i18n="kindPeople">People</p>
+        <h3 data-i18n="cardCommittee">The Institute committee</h3>
+        <p data-i18n="cardCommitteeEx">Fictional volunteers who ran the Saturday dances.</p>
+      </article>
+      <article class="record" id="record-ballroom">
+        <p class="kind" data-i18n="kindPlace">Place</p>
+        <h3 data-i18n="cardBallroom">The ballroom</h3>
+        <p data-i18n="cardBallroomEx">The main hall of the fictional Institute.</p>
+      </article>
+      <article class="record" id="record-street">
+        <p class="kind" data-i18n="kindPlace">Place</p>
+        <h3 data-i18n="cardStreet">High Street, Cwm Branwen</h3>
+        <p data-i18n="cardStreetEx">A fictional valley street leading to the hall.</p>
+      </article>
+      <article class="record" id="record-banner">
+        <p class="kind" data-i18n="kindObject">Object</p>
+        <h3 data-i18n="cardBanner">Institute banner</h3>
+        <p data-i18n="cardBannerEx">A fictional embroidered banner used on procession days.</p>
+      </article>
+      <article class="record" id="record-piano">
+        <p class="kind" data-i18n="kindObject">Object</p>
+        <h3 data-i18n="cardPiano">Upright piano</h3>
+        <p data-i18n="cardPianoEx">A fictional instrument kept at the side of the stage.</p>
+      </article>
+      <article class="record" id="record-programme">
+        <p class="kind" data-i18n="kindDocument">Document</p>
+        <h3 data-i18n="cardProgramme">Dance programme, 1964</h3>
+        <p data-i18n="cardProgrammeEx">A fictional printed programme for a Saturday dance.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p data-i18n="footer">Sample page by MN Labs Ltd for Celynen Collieries Institute &amp; Memorial Hall, notice NOV680916. Fictional content only. Built to WCAG 2.2 AA as a static demonstration, not the finished platform.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
