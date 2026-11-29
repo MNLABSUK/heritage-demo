@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+  <title id="t">Illustration of a fictional miners' institute</title>
+  <desc id="d">A stone hall with a pediment, tall windows and a banner over the door, set against a valley hillside. Sample artwork only.</desc>
+  <rect width="640" height="400" fill="#D8CDB8"/>
+  <rect y="250" width="640" height="150" fill="#C4B39A"/>
+  <path d="M0 250 L80 210 L160 255 L250 200 L340 248 L430 190 L520 250 L640 205 L640 260 L0 260 Z" fill="#6E7A68"/>
+  <path d="M0 248 L80 208 L160 253 L250 198 L340 246 L430 188 L520 248 L640 203 L640 218 L520 258 L430 200 L340 256 L250 210 L160 265 L80 222 L0 262 Z" fill="#5B6656"/>
+  <rect x="0" y="318" width="640" height="82" fill="#4A453F"/>
+  <rect x="0" y="318" width="640" height="10" fill="#3A362F"/>
+  <g fill="#9A8A70">
+    <rect x="18" y="300" width="26" height="28"/>
+    <rect x="58" y="292" width="22" height="36"/>
+    <rect x="560" y="296" width="24" height="32"/>
+    <rect x="596" y="288" width="20" height="40"/>
+  </g>
+  <rect x="118" y="86" width="404" height="232" fill="#E8DFCE" stroke="#1A242B" stroke-width="3"/>
+  <polygon points="100,86 320,18 540,86" fill="#8B3A2A" stroke="#1A242B" stroke-width="3"/>
+  <rect x="292" y="36" width="56" height="36" fill="#E8DFCE" stroke="#1A242B" stroke-width="2"/>
+  <text x="320" y="61" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#1A242B">AD 1911</text>
+  <g fill="#1A242B">
+    <rect x="150" y="114" width="70" height="110"/>
+    <rect x="236" y="114" width="70" height="110"/>
+    <rect x="334" y="114" width="70" height="110"/>
+    <rect x="420" y="114" width="70" height="110"/>
+  </g>
+  <g fill="#C9A227" opacity="0.85">
+    <rect x="158" y="122" width="24" height="42"/>
+    <rect x="188" y="122" width="24" height="42"/>
+    <rect x="158" y="170" width="24" height="42"/>
+    <rect x="188" y="170" width="24" height="42"/>
+    <rect x="244" y="122" width="24" height="42"/>
+    <rect x="274" y="122" width="24" height="42"/>
+    <rect x="244" y="170" width="24" height="42"/>
+    <rect x="274" y="170" width="24" height="42"/>
+    <rect x="342" y="122" width="24" height="42"/>
+    <rect x="372" y="122" width="24" height="42"/>
+    <rect x="342" y="170" width="24" height="42"/>
+    <rect x="372" y="170" width="24" height="42"/>
+    <rect x="428" y="122" width="24" height="42"/>
+    <rect x="458" y="122" width="24" height="42"/>
+    <rect x="428" y="170" width="24" height="42"/>
+    <rect x="458" y="170" width="24" height="42"/>
+  </g>
+  <rect x="286" y="236" width="68" height="82" fill="#1A242B"/>
+  <rect x="294" y="244" width="24" height="66" fill="#3A362F"/>
+  <rect x="322" y="244" width="24" height="66" fill="#3A362F"/>
+  <rect x="200" y="248" width="260" height="28" fill="#8B3A2A"/>
+  <text x="330" y="267" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#F4EFE4">MINERS' INSTITUTE</text>
+  <circle cx="160" y="300" r="6" fill="#F3E1A8"/>
+  <circle cx="480" y="300" r="6" fill="#F3E1A8"/>
+</svg>

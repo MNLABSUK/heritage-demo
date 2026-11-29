@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-labelledby="t d">
+  <title id="t">Illustration of a fictional institute ballroom</title>
+  <desc id="d">A high hall with a stage, chairs along the walls and warm lamps. Sample artwork only.</desc>
+  <rect width="400" height="280" fill="#E8DFCE"/>
+  <rect width="400" height="170" fill="#C9BBA3"/>
+  <polygon points="0,170 200,130 400,170 400,280 0,280" fill="#B7A68C"/>
+  <rect x="80" y="70" width="240" height="70" fill="#1A242B"/>
+  <rect x="96" y="86" width="208" height="46" fill="#2A3842"/>
+  <rect x="40" y="200" width="28" height="22" fill="#6E2C20"/>
+  <rect x="80" y="208" width="28" height="22" fill="#6E2C20"/>
+  <rect x="292" y="208" width="28" height="22" fill="#6E2C20"/>
+  <rect x="332" y="200" width="28" height="22" fill="#6E2C20"/>
+  <circle cx="70" cy="60" r="8" fill="#F3E1A8"/>
+  <circle cx="330" cy="60" r="8" fill="#F3E1A8"/>
+  <circle cx="200" cy="44" r="8" fill="#F3E1A8"/>
+</svg>

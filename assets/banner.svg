@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-labelledby="t d">
+  <title id="t">Illustration of a fictional institute banner</title>
+  <desc id="d">A red and gold ceremonial banner hanging from a pole, with a simple emblem. Sample artwork only.</desc>
+  <rect width="400" height="280" fill="#E8DFCE"/>
+  <rect x="40" y="36" width="12" height="220" fill="#3A362F"/>
+  <rect x="28" y="28" width="36" height="14" rx="2" fill="#6B5420"/>
+  <path d="M52 48 H300 Q330 48 330 78 V210 Q330 240 300 240 H52 Z" fill="#8B3A2A" stroke="#6B5420" stroke-width="6"/>
+  <circle cx="190" cy="130" r="42" fill="none" stroke="#C9A227" stroke-width="5"/>
+  <path d="M190 102 L198 122 H220 L202 134 L210 156 L190 142 L170 156 L178 134 L160 122 H182 Z" fill="#C9A227"/>
+  <text x="190" y="198" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#F4EFE4">CWM BRANWEN</text>
+</svg>
